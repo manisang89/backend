@@ -1,0 +1,374 @@
+{
+  "stats": {
+    "suites": 4,
+    "tests": 24,
+    "passes": 24,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-03-15T16:49:07.423Z",
+    "end": "2026-03-15T16:49:07.518Z",
+    "duration": 95
+  },
+  "suites": [
+    {
+      "title": "Testing_App",
+      "tests": [
+        {
+          "fullTitle": "Testing_App WSA 1 - required bodyparser",
+          "title": "WSA 1 - required bodyparser",
+          "duration": 1,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_App WSA 2 - required requestLogger",
+          "title": "WSA 2 - required requestLogger",
+          "duration": 0,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_App WSA 3 - required router",
+          "title": "WSA 3 - required router",
+          "duration": 0,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_App WSA 4 - required errorLogger",
+          "title": "WSA 4 - required errorLogger",
+          "duration": 0,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_App WSA 5 - Used the middlewares in correct order",
+          "title": "WSA 5 - Used the middlewares in correct order",
+          "duration": 1,
+          "result": "passed",
+          "err": {}
+        }
+      ]
+    },
+    {
+      "title": "Testing_ErrorLogger",
+      "tests": [
+        {
+          "fullTitle": "Testing_ErrorLogger WSE 1 - Response status set to 500 by default for Error",
+          "title": "WSE 1 - Response status set to 500 by default for Error",
+          "duration": 1,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_ErrorLogger WSE 2 - Response status is set using Error status",
+          "title": "WSE 2 - Response status is set using Error status",
+          "duration": 1,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_ErrorLogger WSE 3 - Response Should Contain Error Message",
+          "title": "WSE 3 - Response Should Contain Error Message",
+          "duration": 0,
+          "result": "passed",
+          "err": {}
+        }
+      ]
+    },
+    {
+      "title": "Testing_Validator",
+      "tests": [
+        {
+          "fullTitle": "Testing_Validator WSV 1 - ValidateFlightId=> Error for invalid Flight Id",
+          "title": "WSV 1 - ValidateFlightId=> Error for invalid Flight Id",
+          "duration": 2,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Validator WSV 2 - ValidateFlightId=> Valid Flight Id, method should not return any value",
+          "title": "WSV 2 - ValidateFlightId=> Valid Flight Id, method should not return any value",
+          "duration": 0,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Validator WSV 3 - validateBookingId=> Error for invalid booking id",
+          "title": "WSV 3 - validateBookingId=> Error for invalid booking id",
+          "duration": 1,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Validator WSV 4 - validateBookingId=> Valid booking id, method should not return any value",
+          "title": "WSV 4 - validateBookingId=> Valid booking id, method should not return any value",
+          "duration": 0,
+          "result": "passed",
+          "err": {}
+        }
+      ]
+    },
+    {
+      "title": "Testing_Routing",
+      "tests": [
+        {
+          "fullTitle": "Testing_Routing WSR 1 - Response from GET /getAllBookings",
+          "title": "WSR 1 - Response from GET /getAllBookings",
+          "duration": 19,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 2 - Error handling in GET /getAllBookings",
+          "title": "WSR 2 - Error handling in GET /getAllBookings",
+          "duration": 4,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 3 - Response from POST /bookFlight",
+          "title": "WSR 3 - Response from POST /bookFlight",
+          "duration": 12,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 4 - Error handling in POST /bookFlight",
+          "title": "WSR 4 - Error handling in POST /bookFlight",
+          "duration": 4,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 5 - Used FlightBooking Bean class in POST /bookFlight",
+          "title": "WSR 5 - Used FlightBooking Bean class in POST /bookFlight",
+          "duration": 8,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 6 - Response from PUT /updateBooking/:bookingId",
+          "title": "WSR 6 - Response from PUT /updateBooking/:bookingId",
+          "duration": 4,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 7 - Error handling in PUT /updateBooking/:bookingId",
+          "title": "WSR 7 - Error handling in PUT /updateBooking/:bookingId",
+          "duration": 3,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 8 - Proper parameters passed to updateBooking method of service",
+          "title": "WSR 8 - Proper parameters passed to updateBooking method of service",
+          "duration": 3,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 9 - Response from GET /bookingsByFlight/:flightId",
+          "title": "WSR 9 - Response from GET /bookingsByFlight/:flightId",
+          "duration": 5,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 10 - Error handling in GET /bookingsByFlight/:flightId",
+          "title": "WSR 10 - Error handling in GET /bookingsByFlight/:flightId",
+          "duration": 3,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 11 - Response from GET /customerBookings/:customerId/:flightId",
+          "title": "WSR 11 - Response from GET /customerBookings/:customerId/:flightId",
+          "duration": 2,
+          "result": "passed",
+          "err": {}
+        },
+        {
+          "fullTitle": "Testing_Routing WSR 12 - Error handling in GET /bookingsByFlight/:flightId",
+          "title": "WSR 12 - Error handling in GET /bookingsByFlight/:flightId",
+          "duration": 3,
+          "result": "passed",
+          "err": {}
+        }
+      ]
+    }
+  ],
+  "pending": [],
+  "failures": [],
+  "passes": [
+    {
+      "fullTitle": "Testing_App WSA 1 - required bodyparser",
+      "title": "WSA 1 - required bodyparser",
+      "duration": 1,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_App WSA 2 - required requestLogger",
+      "title": "WSA 2 - required requestLogger",
+      "duration": 0,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_App WSA 3 - required router",
+      "title": "WSA 3 - required router",
+      "duration": 0,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_App WSA 4 - required errorLogger",
+      "title": "WSA 4 - required errorLogger",
+      "duration": 0,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_App WSA 5 - Used the middlewares in correct order",
+      "title": "WSA 5 - Used the middlewares in correct order",
+      "duration": 1,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_ErrorLogger WSE 1 - Response status set to 500 by default for Error",
+      "title": "WSE 1 - Response status set to 500 by default for Error",
+      "duration": 1,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_ErrorLogger WSE 2 - Response status is set using Error status",
+      "title": "WSE 2 - Response status is set using Error status",
+      "duration": 1,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_ErrorLogger WSE 3 - Response Should Contain Error Message",
+      "title": "WSE 3 - Response Should Contain Error Message",
+      "duration": 0,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Validator WSV 1 - ValidateFlightId=> Error for invalid Flight Id",
+      "title": "WSV 1 - ValidateFlightId=> Error for invalid Flight Id",
+      "duration": 2,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Validator WSV 2 - ValidateFlightId=> Valid Flight Id, method should not return any value",
+      "title": "WSV 2 - ValidateFlightId=> Valid Flight Id, method should not return any value",
+      "duration": 0,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Validator WSV 3 - validateBookingId=> Error for invalid booking id",
+      "title": "WSV 3 - validateBookingId=> Error for invalid booking id",
+      "duration": 1,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Validator WSV 4 - validateBookingId=> Valid booking id, method should not return any value",
+      "title": "WSV 4 - validateBookingId=> Valid booking id, method should not return any value",
+      "duration": 0,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 1 - Response from GET /getAllBookings",
+      "title": "WSR 1 - Response from GET /getAllBookings",
+      "duration": 19,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 2 - Error handling in GET /getAllBookings",
+      "title": "WSR 2 - Error handling in GET /getAllBookings",
+      "duration": 4,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 3 - Response from POST /bookFlight",
+      "title": "WSR 3 - Response from POST /bookFlight",
+      "duration": 12,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 4 - Error handling in POST /bookFlight",
+      "title": "WSR 4 - Error handling in POST /bookFlight",
+      "duration": 4,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 5 - Used FlightBooking Bean class in POST /bookFlight",
+      "title": "WSR 5 - Used FlightBooking Bean class in POST /bookFlight",
+      "duration": 8,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 6 - Response from PUT /updateBooking/:bookingId",
+      "title": "WSR 6 - Response from PUT /updateBooking/:bookingId",
+      "duration": 4,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 7 - Error handling in PUT /updateBooking/:bookingId",
+      "title": "WSR 7 - Error handling in PUT /updateBooking/:bookingId",
+      "duration": 3,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 8 - Proper parameters passed to updateBooking method of service",
+      "title": "WSR 8 - Proper parameters passed to updateBooking method of service",
+      "duration": 3,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 9 - Response from GET /bookingsByFlight/:flightId",
+      "title": "WSR 9 - Response from GET /bookingsByFlight/:flightId",
+      "duration": 5,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 10 - Error handling in GET /bookingsByFlight/:flightId",
+      "title": "WSR 10 - Error handling in GET /bookingsByFlight/:flightId",
+      "duration": 3,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 11 - Response from GET /customerBookings/:customerId/:flightId",
+      "title": "WSR 11 - Response from GET /customerBookings/:customerId/:flightId",
+      "duration": 2,
+      "result": "passed",
+      "err": {}
+    },
+    {
+      "fullTitle": "Testing_Routing WSR 12 - Error handling in GET /bookingsByFlight/:flightId",
+      "title": "WSR 12 - Error handling in GET /bookingsByFlight/:flightId",
+      "duration": 3,
+      "result": "passed",
+      "err": {}
+    }
+  ]
+}
